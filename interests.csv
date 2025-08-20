@@ -1,0 +1,4 @@
+timestamp,location,sqft,bath,bhk,floors,predicted_price_lakhs,dominant_color,image_path
+2025-08-12 19:19:09, Anekal,1000,2,2,1,45.83,"(135, 133, 125)",saved_images\img_20250812_191909551811.png
+2025-08-12 19:44:06, Thanisandra,1200,3,2,2,74.02,"(135, 133, 125)",saved_images\img_20250812_194405684074.png
+2025-08-15 15:20:20,1A Block Koramangala,1200,2,2,2,56.86,"(135, 133, 125)",saved_images\img_20250815_152020425494.png

@@ -1,0 +1,2 @@
+timestamp,location,sqft,bath,bhk,floors,predicted_price,dominant_color,image_path
+2025-08-12 15:39:09, Anekal,1000.0,1,2,1,50.55,"(135, 133, 125)",saved_images\img_20250812_153909379001.png
